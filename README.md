@@ -51,7 +51,7 @@ Add the following block to your `~/.config/yazi/yazi.toml` (on Windows it's `%Ap
 ```toml
 [plugin]
 prepend_previewers = [  
-    { name = "*.docx", run = "doxx" }
+    { url = "*.docx", run = "doxx" }
 ]
 ```
 
