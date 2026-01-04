@@ -46,7 +46,7 @@ or
 
 To use this Lua plugin, you must configure it in your `yazi.toml` file.
 
-Add the following block to your `~/.config/yazi/yazi.toml`:
+Add the following block to your `~/.config/yazi/yazi.toml` (on Windows it's `%AppData%\yazi\config\yazi.toml`):
 
 ```toml
 [plugin]
